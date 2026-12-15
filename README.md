@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,109 · **Forks**: 377 · **Open issues**: 112 · **Contributors**: 23
+- **Stars**: 4,109 · **Forks**: 378 · **Open issues**: 112 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 3 | 1 | 0 | 0 | 4 |
-| last180d | 2026-06-17 | 0 | 3 | 1 | 0 | 0 | 4 |
-| 360d | 2025-12-19 | 0 | 6 | 1 | 2 | 1 | 6 |
-| last720d | 2024-12-24 | 0 | 9 | 1 | 3 | 3 | 9 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 3 | 1 | 0 | 0 | 4 |
+| last180d | 2026-06-18 | 0 | 3 | 1 | 0 | 0 | 4 |
+| 360d | 2025-12-20 | 0 | 6 | 1 | 2 | 1 | 6 |
+| last720d | 2024-12-25 | 0 | 9 | 1 | 3 | 3 | 9 |
 
 ## Release assets
 
@@ -106,15 +106,6 @@ Lowest-scoring checks:
 | [nali-windows-amd64-v0.8.1.zip](https://github.com/zu1k/nali/releases/download/v0.8.1/nali-windows-amd64-v0.8.1.zip) | 4.3 MiB | `native/win/x64` |
 | [nali-windows-amd64-v0.8.1.zip.sha256](https://github.com/zu1k/nali/releases/download/v0.8.1/nali-windows-amd64-v0.8.1.zip.sha256) | 96 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/nali). **11** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.8.1` | ✅ latest |
-| Nix unstable | `0.8.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for nali lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nali` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -124,4 +115,4 @@ Install metadata for nali lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:50:14Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:53:25Z._
