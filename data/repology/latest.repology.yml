@@ -153,3 +153,15 @@
   summary: An offline tool for querying IP geographic information and CDN provider
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: nali
+  binname: nali
+  visiblename: nali
+  version: "0.2"
+  origversion: 0.2-1
+  status: outdated
+  summary: qqwry
+  maintainers:
+    - qwivan@aur
+  licenses:
+    - GPL
