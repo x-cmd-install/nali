@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 62 · **Open PRs**: 3 · **Closed issues**: 101 · **Open issues**: 11 · **Commits**: 299
+- **Releases**: 44 · **Merged PRs**: 62 · **Open PRs**: 4 · **Closed issues**: 101 · **Open issues**: 11 · **Commits**: 299
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 3 | 2 | 0 | 0 | 4 |
-| 360d | 2026-01-05 | 0 | 6 | 2 | 2 | 1 | 6 |
-| last720d | 2025-01-10 | 0 | 7 | 2 | 2 | 2 | 7 |
+| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 3 | 3 | 0 | 0 | 4 |
+| 360d | 2026-01-06 | 0 | 6 | 3 | 2 | 1 | 6 |
+| last720d | 2025-01-11 | 0 | 7 | 3 | 2 | 2 | 7 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for nali lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:37:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:08:27Z._
